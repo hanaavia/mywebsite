@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Profile - Website Project</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="all-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <style>
+        body.profile {
+            padding-top: 70px;
+        }
+
+        
+        .skills-tag {
+            display: inline-block;
+            margin: 5px;
+            padding: 6px 12px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: #fff;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            cursor: default;
+        }
+
+    
+        #profile-pic {
+            width: 400px;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 50%;
+            transition: transform 0.3s ease;
+        }
+
+        #profile-pic:hover {
+            transform: scale(1.1);
+        }
+
+        
+        @media (max-width: 768px) {
+            #profile-pic {
+                width: 300px;
+                height: 300px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            #profile-pic {
+                width: 200px;
+                height: 200px;
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body class="profile">
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">🎨 MyProject ✨</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">🏠 Homepage</a></li>
+                <li class="nav-item"><a class="nav-link active" aria-current="page" href="profile.html">👤 Profile</a></li>
+                <li class="nav-item"><a class="nav-link" href="hometown.html">🏙️ Hometown</a></li>
+                <li class="nav-item"><a class="nav-link" href="food.html">🍜 Local Food</a></li>
+                <li class="nav-item"><a class="nav-link" href="tourist.html">🏛️ Tourist Places</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main>
+    <div class="container my-5">
+        <div class="profile-container">
+            <div class="row align-items-center">
+                <!-- Gambar di kiri -->
+                <div class="col-md-4 text-center profile-image">
+                    <img src="gambar/gambar_4.jpeg" 
+                         class="img-fluid rounded-circle" 
+                         alt="Profile Photo" 
+                         id="profile-pic">
+                </div>
+
+                <!-- Teks di kanan -->
+                <div class="col-md-8 profile-text">
+                    <h1 class="display-5 mb-3 profile-title">🌟 Via Hana Nurma Putri 🌟</h1>
+                    <p class="text-muted fs-5">📚 5025241048 | 💻 Sepuluh Nopember Institute of Technology</p>
+                    
+                    <div class="fun-fact" id="fact-1">
+                        <h5>🚀 About Me</h5>
+                        <p>I enjoy learning new things, eating, sleeping, and watching movies.</p>
+                    </div>
+
+                    <div class="fun-fact" id="fact-2">
+                        <h5>🎓 Education & Focus</h5>
+                        <p>
+                            I am currently studying at Sepuluh Nopember Institute of Technology 
+                            with a focus on courses related to software engineering and artificial intelligence. 
+                            This website is one of the results of my learning journey.
+                        </p>
+                    </div>
+
+                    <div class="fun-fact" id="fact-3">
+                        <h5>🏆 Organizations & Projects</h5>
+                        <ul class="list-unstyled">
+                            <li><strong>NLC Schematics 2025</strong> – Division: Event</li>
+                            <li><strong>Internship Antasena</strong> – Division: Sponsorship</li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-4">
+                        <h5>🛠️ Skills & Interests:</h5>
+                        <span class="skills-tag">C</span>
+                        <span class="skills-tag">C++</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="footer mt-auto py-3 bg-light">
+    <div class="container text-center">
+        <span class="text-muted">&copy; 2025 Via Hana Nurma Putri</span>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</body>
+</html>
